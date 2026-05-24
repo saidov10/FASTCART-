@@ -1,17 +1,17 @@
-import React, { useEffect } from 'react'
+import { ArrowLeft, ArrowRight, Loader2 } from 'lucide-react'
+import { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import { Swiper, SwiperSlide } from 'swiper/react'
 import { Navigation } from 'swiper/modules'
-import type { RootState, AppDispatch } from '../store/store'
+import { Swiper, SwiperSlide } from 'swiper/react'
 import { getProducts } from '../reducer/ProductSlice'
+import type { AppDispatch, RootState } from '../store/store'
 import ProductCard from './ui/ProductCard'
-import { Loader2, ArrowLeft, ArrowRight } from 'lucide-react'
 
 
+import { useNavigate } from 'react-router-dom'
 import 'swiper/css'
 import 'swiper/css/bundle'
 import 'swiper/css/navigation'
-import { useNavigate } from 'react-router-dom'
 
 export default function ExploreProducts() {
   const navigate=useNavigate()

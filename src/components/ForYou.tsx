@@ -1,12 +1,12 @@
-import React, { useEffect } from 'react'
+import { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import type { RootState, AppDispatch } from '../store/store'
-import { getProducts } from '../reducer/ProductSlice'
 import ProductCard from '../components/ui/ProductCard'
+import { getProducts } from '../reducer/ProductSlice'
+import type { AppDispatch, RootState } from '../store/store'
 
 // Импортируем Swiper для карусели на смартфонах
-import { Swiper, SwiperSlide } from 'swiper/react'
 import 'swiper/css'
+import { Swiper, SwiperSlide } from 'swiper/react'
 
 export default function ForYou() {
   const dispatch = useDispatch<AppDispatch>()

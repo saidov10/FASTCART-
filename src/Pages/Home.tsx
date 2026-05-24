@@ -1,19 +1,19 @@
-import React, { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { axiosRequest } from '../utils/token'
-import HeroSlider from '../components/ui/HeroSlider'
 import { ChevronRight, Loader2 } from 'lucide-react'
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { Link } from 'react-router-dom'
+import HeroSlider from '../components/ui/HeroSlider'
+import { axiosRequest } from '../utils/token'
 
-import FlashSalesHeader from '../components/ui/FlashSalesHeader';
-import FlashSalesSlider from '../components/ui/FlashSalesSlider';
+import FlashSalesHeader from '../components/ui/FlashSalesHeader'
+import FlashSalesSlider from '../components/ui/FlashSalesSlider'
 
-import Category from '../components/ui/Category';
-import BestProducts from '../components/BestProducts';
-import Kalonka from '../components/kalonka';
-import ExploreProducts from '../components/ExploreProduct';
-import NewArrival from './NewArrival';
-import FeaturesBlock from '../components/FeatureBlock';
+import BestProducts from '../components/BestProducts'
+import ExploreProducts from '../components/ExploreProduct'
+import FeaturesBlock from '../components/FeatureBlock'
+import Kalonka from '../components/kalonka'
+import Category from '../components/ui/Category'
+import NewArrival from './NewArrival'
 
 
 interface CategoryItem {

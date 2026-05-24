@@ -1,14 +1,13 @@
-import React from 'react';
+import { Heart, LogOut, ShoppingBag, User } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
-import { User, ShoppingBag, Heart, LogOut } from 'lucide-react';
+import { useAuth } from '../../App';
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "./dropdown-menu";
-import { useAuth } from '../../App';
-import { useTranslation } from 'react-i18next';
 
 interface UserDropdownProps {
   isMobile?: boolean;

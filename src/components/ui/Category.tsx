@@ -1,15 +1,19 @@
-import React, { useEffect, useState } from 'react'
+import {
+  ArrowLeft, ArrowRight,
+  Dumbbell,
+  Gamepad2, Handbag, House,
+  Loader2,
+  Shapes,
+  Smartphone
+} from 'lucide-react'
+import { useEffect } from 'react'
+import { useTranslation } from 'react-i18next'
 import { useDispatch, useSelector } from 'react-redux'
 import { useNavigate } from 'react-router-dom'
-import { Swiper, SwiperSlide } from 'swiper/react'
 import { Navigation } from 'swiper/modules'
-import type { RootState, AppDispatch } from '../../store/store'
+import { Swiper, SwiperSlide } from 'swiper/react'
 import { getCategories } from '../../reducer/CategorySlice'
-import { 
-  Loader2, ArrowLeft, ArrowRight, 
-  Smartphone, Gamepad2, Handbag, House, Dumbbell, Shapes
-} from 'lucide-react'
-import { useTranslation } from 'react-i18next'
+import type { AppDispatch, RootState } from '../../store/store'
 
 // Стили Swiper
 import 'swiper/css'

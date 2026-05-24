@@ -1,11 +1,10 @@
-import React from 'react'
-import { Swiper, SwiperSlide } from 'swiper/react'
-import { Pagination, Autoplay } from 'swiper/modules'
 import { ArrowRight } from 'lucide-react'
-import iphone from '../../assets/hero_endframe__cvklg0xk3w6e_large 2.png'
+import { useTranslation } from 'react-i18next'
 import 'swiper/css'
 import 'swiper/css/pagination'
-import { useTranslation } from 'react-i18next'
+import { Autoplay, Pagination } from 'swiper/modules'
+import { Swiper, SwiperSlide } from 'swiper/react'
+import iphone from '../../assets/hero_endframe__cvklg0xk3w6e_large 2.png'
 
 export default function HeroSlider() {
   const { t } = useTranslation()

@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react'
-import WishlistCard from '../components/ui/WishlistCard'
+import { useEffect, useState } from 'react'
 import ForYou from '../components/ForYou'
+import WishlistCard from '../components/ui/WishlistCard'
 
 interface Product {
   id?: string | number

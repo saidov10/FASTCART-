@@ -1,8 +1,7 @@
-import React from 'react'
-import img1 from '../assets/ps5-slim-goedkope-playstation_large 1 (1).png'
 import img2 from '../assets/attractive-woman-wearing-hat-posing-black-background 1 (1).png'
 import img3 from '../assets/Frame 706 (1).png'
 import img4 from '../assets/Frame 707 (1).png'
+import img1 from '../assets/ps5-slim-goedkope-playstation_large 1 (1).png'
 export default function NewArrival() {
   return (
     <div className="w-full bg-white dark:bg-zinc-950 pt-16 pb-24 transition-colors duration-200">

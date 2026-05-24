@@ -1,5 +1,5 @@
-import React, { useState, useRef, useEffect } from 'react'
 import { ShoppingCart, Trash2 } from 'lucide-react'
+import React, { useEffect, useRef, useState } from 'react'
 
 interface Product {
   id?: string | number

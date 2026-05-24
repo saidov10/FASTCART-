@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { X, Trash2, RotateCw, ChevronUp, ChevronDown } from 'lucide-react';
+import { ChevronDown, ChevronUp, RotateCw, Trash2, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 export default function CartPage() {

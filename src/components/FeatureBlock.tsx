@@ -1,5 +1,4 @@
-import React from 'react'
-import { Truck, Headphones, ShieldCheck } from 'lucide-react'
+import { Headphones, ShieldCheck, Truck } from 'lucide-react'
 
 export default function FeaturesBlock() {
   const features = [

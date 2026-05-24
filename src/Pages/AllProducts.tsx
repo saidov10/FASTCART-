@@ -1,11 +1,11 @@
+import { ChevronDown, Loader2, SlidersHorizontal, Star, X } from 'lucide-react'
 import React, { useEffect, useMemo, useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import { useSearchParams } from 'react-router-dom'
-import type { RootState, AppDispatch } from '../store/store'
-import { getProducts } from '../reducer/ProductSlice'
-import { getBrands } from '../reducer/BrandSlice' 
 import ProductCard from '../components/ui/ProductCard'
-import { ChevronDown, SlidersHorizontal, Loader2, Star, X } from 'lucide-react'
+import { getBrands } from '../reducer/BrandSlice'
+import { getProducts } from '../reducer/ProductSlice'
+import type { AppDispatch, RootState } from '../store/store'
 
 export default function ProductCatalog() {
   const dispatch = useDispatch<AppDispatch>()

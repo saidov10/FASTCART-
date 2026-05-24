@@ -1,13 +1,10 @@
-import React from 'react';
-import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Eye } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { axiosRequest, saveToken } from '@/utils/token';
 import { useFormik } from 'formik';
-import * as Yup from 'yup'
-import { axiosRequest } from '@/utils/token';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'sonner';
-import { saveToken } from '@/utils/token';
+import * as Yup from 'yup';
 import { useAuth } from '../App';
 export default function Login() {
   const { login } = useAuth();

@@ -1,12 +1,12 @@
-import React, { useState, useEffect } from 'react';
-import { Search, Heart, ShoppingCart, Menu } from 'lucide-react';
-import logo from '../../assets/Group 1116606595 (1).png';
-import { NavLink, useNavigate } from 'react-router-dom';
-import { ModeToggle } from './mode-toggle';
-import { I18nButton } from './i18nButton';
-import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from "./sheet";
-import UserDropdown from './UserDropdown';
+import { Heart, Menu, Search, ShoppingCart } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { NavLink, useNavigate } from 'react-router-dom';
+import logo from '../../assets/Group 1116606595 (1).png';
+import { I18nButton } from './i18nButton';
+import { ModeToggle } from './mode-toggle';
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "./sheet";
+import UserDropdown from './UserDropdown';
 
 export default function Header() {
   const navigate = useNavigate();

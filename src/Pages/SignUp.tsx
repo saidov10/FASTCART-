@@ -1,11 +1,10 @@
-import React from 'react';
-import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { useFormik } from "formik";
-import * as Yup from "yup";
-import { axiosRequest } from '../utils/token';
 import { useNavigate } from 'react-router-dom';
 import { toast } from "sonner"; // Импортируем напрямую из sonner
+import * as Yup from "yup";
+import { axiosRequest } from '../utils/token';
 
 export default function SignUp() {
   const navigate = useNavigate();

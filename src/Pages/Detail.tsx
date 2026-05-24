@@ -1,16 +1,16 @@
-import React, { useState, useEffect } from 'react'
-import { useParams, useNavigate } from 'react-router-dom'
-import { Heart, Star, Plus, Minus, Truck, RefreshCw } from 'lucide-react'
-import { useSelector, useDispatch } from 'react-redux'
-import { getProducts } from '../reducer/ProductSlice' // Импортируем твой Thunk
+import { Heart, Minus, Plus, RefreshCw, Star, Truck } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { useDispatch, useSelector } from 'react-redux'
+import { useNavigate, useParams } from 'react-router-dom'
 import type { ProductItem } from '../reducer/ProductSlice'
+import { getProducts } from '../reducer/ProductSlice'; // Импортируем твой Thunk
 
 export default function Detail() {
   const { id } = useParams<{ id: string }>()
   const navigate = useNavigate()
   const dispatch = useDispatch<any>()
 
-  // Достаем продукты, статус загрузки и ошибку из твоего ProductSlice
+  
   const { products, loading } = useSelector((state: any) => state.products)
 
   const numericId = Number(id)
@@ -73,7 +73,7 @@ export default function Detail() {
     }
   }, [id, numericId, products])
 
-  // Ждём загрузку, чтобы страница не падала при F5
+ 
   if (loading && products.length === 0) {
     return (
       <div className="w-full min-h-[60vh] flex items-center justify-center bg-white dark:bg-zinc-950">
@@ -82,7 +82,7 @@ export default function Detail() {
     )
   }
 
-  // Если загрузка прошла, но продукта реально нет в базе
+  
   if (!product && !loading) {
     return (
       <div className="w-full text-center py-20 bg-white dark:bg-zinc-950 text-black dark:text-white">

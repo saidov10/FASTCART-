@@ -1,10 +1,9 @@
-import React from 'react'
-import { SendHorizontal} from 'lucide-react'
-import inst from '../../assets/icon-instagram (1).png'
-import facebook from '../../assets/Icon-Facebook (1).png'
-import twitter from '../../assets/Icon-Twitter (1).png'
-import linkedin from '../../assets/Icon-Linkedin (1).png'
+import { SendHorizontal } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import facebook from '../../assets/Icon-Facebook (1).png'
+import inst from '../../assets/icon-instagram (1).png'
+import linkedin from '../../assets/Icon-Linkedin (1).png'
+import twitter from '../../assets/Icon-Twitter (1).png'
 
 export default function Footer() {
   const { t } = useTranslation()

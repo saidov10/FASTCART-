@@ -1,4 +1,3 @@
-import React from 'react'
 import kalonka from '../assets/Frame 694.svg'
 export default function Kalonka() {
   // Статичные данные для таймера строго по макету

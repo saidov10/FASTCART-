@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react'
-import { ArrowLeft, ArrowRight } from 'lucide-react'
-import { useTranslation } from 'react-i18next'
+import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 interface TimeLeft {
   days: string;
