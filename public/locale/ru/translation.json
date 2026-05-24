@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "home": "Главная",
+    "contact": "Контакты",
+    "about": "О нас",
+    "signUp": "Регистрация",
+    "logIn": "Войти",
+    "searchPlaceholder": "Что вы ищете?",
+    "wishlist": "Избранное",
+    "cart": "Корзина",
+    "myAccount": "Мой аккаунт",
+    "manageAccount": "Управление аккаунтом",
+    "myOrder": "Мой заказ",
+    "myWishlist": "Мое избранное",
+    "logout": "Выйти",
+    "settings": "Настройки"
+  },
+  "footer": {
+    "subscribe": "Подписаться",
+    "getDiscount": "Получите скидку 10% на первый заказ",
+    "emailPlaceholder": "Введите ваш email",
+    "support": "Поддержка",
+    "address": "111 Биджой Сарани, Дакка, DH 1515, Бангладеш.",
+    "account": "Аккаунт",
+    "quickLink": "Быстрые ссылки",
+    "privacyPolicy": "Политика конфиденциальности",
+    "termsOfUse": "Условия использования",
+    "faq": "FAQ",
+    "social": "Соцсети",
+    "copyright": "Copyright Rimel 2022. Все права защищены"
+  },
+  "home": {
+    "noSubcategories": "Подкатегории не найдены",
+    "featured": "Рекомендуемые",
+    "newArrival": "Новые поступления",
+    "shopNow": "Купить сейчас",
+    "thisMonth": "В этом месяце",
+    "bestSelling": "Самые продаваемые товары",
+    "viewAll": "Посмотреть все",
+    "ourProducts": "Наши товары",
+    "exploreProducts": "Исследуйте наши товары",
+    "viewAllProducts": "Посмотреть все товары",
+    "justForYou": "Специально для вас",
+    "seeAll": "Смотреть все",
+    "categories": "Категории",
+    "browseByCategory": "Поиск по категориям",
+    "buyNow": "Купить сейчас!",
+    "enhanceMusic1": "Улучшите свой",
+    "enhanceMusic2": "музыкальный опыт"
+  },
+  "timer": {
+    "days": "Дней",
+    "hours": "Часов",
+    "minutes": "Минут",
+    "seconds": "Секунд"
+  },
+  "features": {
+    "delivery": {
+      "title": "БЕСПЛАТНАЯ И БЫСТРАЯ ДОСТАВКА",
+      "desc": "Бесплатная доставка для всех заказов от $140"
+    },
+    "service": {
+      "title": "СЛУЖБА ПОДДЕРЖКИ 24/7",
+      "desc": "Дружелюбная поддержка клиентов 24/7"
+    },
+    "guarantee": {
+      "title": "ГАРАНТИЯ ВОЗВРАТА ДЕНЕГ",
+      "desc": "Мы возвращаем деньги в течение 30 дней"
+    }
+  },
+  "flashSales": {
+    "today": "Сегодня",
+    "title": "Флеш-распродажа",
+    "noSales": "В настоящее время распродаж нет."
+  },
+  "catalog": {
+    "allProducts": "Все товары",
+    "category": "Категория",
+    "brands": "Бренды",
+    "noBrands": "Бренды не найдены",
+    "priceRange": "Диапазон цен",
+    "min": "Мин",
+    "max": "Макс",
+    "condition": "Состояние",
+    "ratings": "Рейтинги",
+    "filters": "Фильтры",
+    "showingProducts": "Показано {{count}} товаров",
+    "popularity": "Популярность",
+    "noProducts": "Не найдено товаров, соответствующих выбранным фильтрам.",
+    "moreProducts": "Больше товаров",
+    "catalogFilters": "Фильтры каталога",
+    "clear": "Очистить",
+    "applyFilters": "Применить фильтры"
+  },
+  "condition": {
+    "any": "Любое",
+    "refurbished": "Восстановленный",
+    "brandNew": "Новый",
+    "oldItems": "Б/У"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Ваша корзина пуста",
+    "emptyDesc": "Добавьте товары, чтобы увидеть их здесь.",
+    "product": "Товар",
+    "price": "Цена",
+    "quantity": "Количество",
+    "subtotal": "Промежуточный итог",
+    "subtotalColon": "Промежуточный итог:",
+    "returnToShop": "Вернуться в магазин",
+    "removeAll": "Удалить все",
+    "couponPlaceholder": "Код купона",
+    "apply": "Применить",
+    "total": "Всего в корзине",
+    "shipping": "Доставка:",
+    "shippingFree": "Бесплатно",
+    "totalLabel": "Итого:",
+    "proceedToCheckout": "Перейти к оформлению"
+  },
+  "checkout": {
+    "title": "Оформление заказа",
+    "billingDetails": "Детали оплаты",
+    "firstName": "Имя",
+    "lastName": "Фамилия",
+    "streetAddress": "Адрес",
+    "apartment": "Квартира, этаж и т.д. (необязательно)",
+    "townCity": "Город",
+    "phoneNumber": "Номер телефона",
+    "emailAddress": "Электронная почта",
+    "saveInfo": "Сохранить эту информацию для быстрого оформления в следующий раз",
+    "noItems": "В вашей корзине нет товаров.",
+    "paymentBank": "Банковская карта",
+    "paymentCod": "Оплата при получении",
+    "placeOrder": "Разместить заказ",
+    "orderPlacedSuccess": "Заказ успешно оформлен!"
+  },
+  "auth": {
+    "createAccount": "Создать аккаунт",
+    "enterDetails": "Введите ваши данные ниже",
+    "placeholderName": "Имя",
+    "placeholderEmail": "Электронная почта",
+    "placeholderPhone": "Номер телефона",
+    "placeholderPassword": "Пароль",
+    "placeholderConfirmPassword": "Подтвердите пароль",
+    "creating": "Создание...",
+    "btnCreateAccount": "Создать аккаунт",
+    "signUpWithGoogle": "Зарегистрироваться через Google",
+    "alreadyHaveAccount": "Уже есть аккаунт?",
+    "btnLogIn": "Войти",
+    "successToast": "Успех!",
+    "accountCreatedToast": "Ваш аккаунт был успешно создан.",
+    "failedToast": "Регистрация не удалась",
+    "failedToastDesc": "Что-то пошло не так. Пожалуйста, попробуйте еще раз.",
+    "loginTitle": "Войти в Exclusive",
+    "forgotPassword": "Забыли пароль?",
+    "btnLogInSubmit": "Войти",
+    "loginSuccessToast": "Вход выполнен успешно!",
+    "loginFailedToast": "Вход не удался",
+    "usernameLabel": "Имя пользователя",
+    "passwordLabel": "Пароль"
+  },
+  "wishlist": {
+    "title": "Избранное",
+    "moveAllToBag": "Переместить все в корзину",
+    "empty": "Ваш список избранного пуст."
+  },
+  "validation": {
+    "nameRequired": "Имя обязательно",
+    "phoneRequired": "Номер телефона обязателен",
+    "invalidEmail": "Некорректный email",
+    "emailRequired": "Email обязателен",
+    "passwordRequired": "Пароль обязателен",
+    "passwordMin": "Пароль должен быть не менее 6 символов",
+    "passwordsMustMatch": "Пароли должны совпадать",
+    "usernameRequired": "Имя пользователя обязательно"
+  },
+  "theme": {
+    "toggle": "Переключить тему",
+    "light": "Светлая",
+    "dark": "Темная",
+    "system": "Системная"
+  },
+  "notFound": {
+    "title": "404 Страница не найдена",
+    "desc": "Посещенная вами страница не найдена. Вы можете вернуться на главную страницу.",
+    "backBtn": "Вернуться на главную страницу"
+  },
+  "productCard": {
+    "addedToCart": "В корзине",
+    "addToCart": "В корзину"
+  }
+}

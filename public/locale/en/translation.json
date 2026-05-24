@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "home": "Home",
+    "contact": "Contact",
+    "about": "About",
+    "signUp": "Sign Up",
+    "logIn": "Log In",
+    "searchPlaceholder": "What are you looking for?",
+    "wishlist": "Wishlist",
+    "cart": "Cart",
+    "myAccount": "My Account",
+    "manageAccount": "Manage My Account",
+    "myOrder": "My Order",
+    "myWishlist": "My Wishlist",
+    "logout": "Logout",
+    "settings": "Settings"
+  },
+  "footer": {
+    "subscribe": "Subscribe",
+    "getDiscount": "Get 10% off your first order",
+    "emailPlaceholder": "Enter your email",
+    "support": "Support",
+    "address": "111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.",
+    "account": "Account",
+    "quickLink": "Quick Link",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms Of Use",
+    "faq": "FAQ",
+    "social": "Social",
+    "copyright": "Copyright Rimel 2022. All right reserved"
+  },
+  "home": {
+    "noSubcategories": "No subcategories found",
+    "featured": "Featured",
+    "newArrival": "New Arrival",
+    "shopNow": "Shop Now",
+    "thisMonth": "This Month",
+    "bestSelling": "Best Selling Products",
+    "viewAll": "View All",
+    "ourProducts": "Our Products",
+    "exploreProducts": "Explore Our Products",
+    "viewAllProducts": "View All Products",
+    "justForYou": "Just For You",
+    "seeAll": "See All",
+    "categories": "Categories",
+    "browseByCategory": "Browse By Category",
+    "buyNow": "Buy Now!",
+    "enhanceMusic1": "Enhance Your",
+    "enhanceMusic2": "Music Experience"
+  },
+  "timer": {
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "features": {
+    "delivery": {
+      "title": "FREE AND FAST DELIVERY",
+      "desc": "Free delivery for all orders over $140"
+    },
+    "service": {
+      "title": "24/7 CUSTOMER SERVICE",
+      "desc": "Friendly 24/7 customer support"
+    },
+    "guarantee": {
+      "title": "MONEY BACK GUARANTEE",
+      "desc": "We return money within 30 days"
+    }
+  },
+  "flashSales": {
+    "today": "Today's",
+    "title": "Flash Sales",
+    "noSales": "No flash sales available at the moment."
+  },
+  "catalog": {
+    "allProducts": "All products",
+    "category": "Category",
+    "brands": "Brands",
+    "noBrands": "No brands found",
+    "priceRange": "Price range",
+    "min": "Min",
+    "max": "Max",
+    "condition": "Condition",
+    "ratings": "Ratings",
+    "filters": "Filters",
+    "showingProducts": "Showing {{count}} products",
+    "popularity": "Popularity",
+    "noProducts": "No products found matching the selected filters.",
+    "moreProducts": "More Products",
+    "catalogFilters": "Catalog Filters",
+    "clear": "Clear",
+    "applyFilters": "Apply Filters"
+  },
+  "condition": {
+    "any": "Any",
+    "refurbished": "Refurbished",
+    "brandNew": "Brand new",
+    "oldItems": "Old items"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your Cart is empty",
+    "emptyDesc": "Add some products to see them here.",
+    "product": "Product",
+    "price": "Price",
+    "quantity": "Quantity",
+    "subtotal": "Subtotal",
+    "subtotalColon": "Subtotal:",
+    "returnToShop": "Return To Shop",
+    "removeAll": "Remove all",
+    "couponPlaceholder": "Coupon Code",
+    "apply": "Apply",
+    "total": "Cart Total",
+    "shipping": "Shipping:",
+    "shippingFree": "Free",
+    "totalLabel": "Total:",
+    "proceedToCheckout": "Proceed to checkout"
+  },
+  "checkout": {
+    "title": "CheckOut",
+    "billingDetails": "Billing Details",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "streetAddress": "Street Address",
+    "apartment": "Apartment, floor, etc. (optional)",
+    "townCity": "Town/City",
+    "phoneNumber": "Phone Number",
+    "emailAddress": "Email Address",
+    "saveInfo": "Save this information for faster check-out next time",
+    "noItems": "No items inside your cart.",
+    "paymentBank": "Bank",
+    "paymentCod": "Cash on delivery",
+    "placeOrder": "Place Order",
+    "orderPlacedSuccess": "Order placed successfully!"
+  },
+  "auth": {
+    "createAccount": "Create an account",
+    "enterDetails": "Enter your details below",
+    "placeholderName": "Name",
+    "placeholderEmail": "Email",
+    "placeholderPhone": "Phone number",
+    "placeholderPassword": "Password",
+    "placeholderConfirmPassword": "Confirm Password",
+    "creating": "Creating...",
+    "btnCreateAccount": "Create Account",
+    "signUpWithGoogle": "Sign up with Google",
+    "alreadyHaveAccount": "Already have account?",
+    "btnLogIn": "Log in",
+    "successToast": "Success!",
+    "accountCreatedToast": "Your account has been created successfully.",
+    "failedToast": "Registration failed",
+    "failedToastDesc": "Something went wrong. Please try again.",
+    "loginTitle": "Log in to Exclusive",
+    "forgotPassword": "Forget Password?",
+    "btnLogInSubmit": "Log In",
+    "loginSuccessToast": "Logged in successfully!",
+    "loginFailedToast": "Login failed",
+    "usernameLabel": "User Name",
+    "passwordLabel": "Password"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "moveAllToBag": "Move All To Bag",
+    "empty": "Your wishlist is empty."
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "phoneRequired": "Phone number is required",
+    "invalidEmail": "Invalid email",
+    "emailRequired": "Email is required",
+    "passwordRequired": "Password is required",
+    "passwordMin": "Password must be at least 6 characters",
+    "passwordsMustMatch": "Passwords must match",
+    "usernameRequired": "Username is required"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "notFound": {
+    "title": "404 Not Found",
+    "desc": "Your visited page not found. You may go home page.",
+    "backBtn": "Back to home page"
+  },
+  "productCard": {
+    "addedToCart": "Added To Cart",
+    "addToCart": "Add To Cart"
+  }
+}
