@@ -15,7 +15,7 @@ interface Product {
 export default function Wishlist() {
   const [wishlistItems, setWishlistItems] = useState<Product[]>([])
 
-  // Загружаем товары из localStorage при монтировании компонента
+  
   useEffect(() => {
     const savedWishlist = localStorage.getItem('greenshop_wishlist')
     if (savedWishlist) {
@@ -27,25 +27,25 @@ export default function Wishlist() {
     }
   }, [])
 
-  // Удаление отдельной карточки из localStorage и стейта
+  
   const handleRemoveItem = (id: string | number) => {
     const updatedWishlist = wishlistItems.filter(item => (item.id !== id && item._id !== id))
     setWishlistItems(updatedWishlist)
     localStorage.setItem('greenshop_wishlist', JSON.stringify(updatedWishlist))
     
-    // Кастомное событие, чтобы шапка/кол-во в navbar тоже обновлялись в реальном времени
+    
     window.dispatchEvent(new Event('wishlistUpdated'))
   }
 
-  // Перенос всех товаров в корзину
+  
   const handleMoveAllToBag = () => {
     if (wishlistItems.length === 0) return
 
-    // Достаем текущую корзину
+    
     const savedCart = localStorage.getItem('greenshop_cart')
     let currentCart: Product[] = savedCart ? JSON.parse(savedCart) : []
 
-    // Объединяем корзину и избранное (исключая дубликаты)
+    
     wishlistItems.forEach(wishItem => {
       const wishId = wishItem.id || wishItem._id
       const exists = currentCart.some(cartItem => (cartItem.id === wishId || cartItem._id === wishId))
@@ -54,12 +54,12 @@ export default function Wishlist() {
       }
     })
 
-    // Сохраняем обновленную корзину, очищаем избранное
+    
     localStorage.setItem('greenshop_cart', JSON.stringify(currentCart))
     localStorage.setItem('greenshop_wishlist', JSON.stringify([]))
     setWishlistItems([])
 
-    // Триггерим обновления по всему приложению
+    
     window.dispatchEvent(new Event('cartUpdated'))
     window.dispatchEvent(new Event('wishlistUpdated'))
   }
@@ -69,7 +69,7 @@ export default function Wishlist() {
     <div className="w-full bg-white dark:bg-zinc-950 py-10 md:py-20 transition-colors duration-200 font-sans min-h-screen">
       <div className="max-w-[1320px] mx-auto px-4 md:px-[60px]">
         
-        {/* Шапка Списка Желаний */}
+        {}
         <div className="flex items-center justify-between mb-10">
           <h2 className="text-black dark:text-white text-xl md:text-2xl font-normal">
             Wishlist ({wishlistItems.length})
@@ -83,7 +83,7 @@ export default function Wishlist() {
           </button>
         </div>
 
-        {/* Сетка товаров */}
+        {}
         {wishlistItems.length === 0 ? (
           <div className="w-full text-center py-20 text-neutral-400 dark:text-neutral-500 text-sm">
             Your wishlist is empty.
@@ -96,7 +96,7 @@ export default function Wishlist() {
                 product={product}
                 onRemove={handleRemoveItem}
                 onAddToCart={(prod) => {
-                  // Логика добавления одного товара в корзину
+                  
                   const savedCart = localStorage.getItem('greenshop_cart')
                   let currentCart: Product[] = savedCart ? JSON.parse(savedCart) : []
                   const prodId = prod.id || prod._id

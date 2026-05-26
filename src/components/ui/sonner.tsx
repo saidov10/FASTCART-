@@ -8,7 +8,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
   return (
     <Sonner
       theme={theme as ToasterProps["theme"]}
-      position="top-center" // <-- Добавляем позицию по умолчанию (сверху по центру)
+      position="top-center" 
       className="toaster group"
       icons={{
         success: (

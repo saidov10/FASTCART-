@@ -1,7 +1,7 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.tsx'
-import './index.css' // Твои стили Tailwind
+import './index.css' 
 import './lib/i18n/i18n.js'
 
 import { Provider } from 'react-redux'

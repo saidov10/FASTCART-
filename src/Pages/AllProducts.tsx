@@ -15,13 +15,13 @@ export default function ProductCatalog() {
   const { products, loading: productsLoading } = useSelector((state: RootState) => state.products)
   const { brands, loading: brandsLoading } = useSelector((state: RootState) => state.brands)
   
-  // --- СОСТОЯНИЯ ФИЛЬТРАЦИИ ---
+  
   const [selectedCategory, setSelectedCategory] = useState(categoryParam || 'All products')
   const [selectedBrands, setSelectedBrands] = useState<string[]>([]) 
   const [selectedCondition, setSelectedCondition] = useState('Any')
   const [selectedRating, setSelectedRating] = useState<number | null>(null)
   
-  // Мобильное меню фильтров (Drawer)
+  
   const [isMobileFilterOpen, setIsMobileFilterOpen] = useState(false)
 
   const [minPriceLimit, setMinPriceLimit] = useState<number>(0)
@@ -109,10 +109,10 @@ export default function ProductCatalog() {
     })
   }, [safeProducts, safeBrands, selectedCategory, selectedBrands, selectedCondition, selectedRating, sliderMin, sliderMax])
 
-  // Рендер контента фильтров (вынесен отдельно для переиспользования в десктопе и в мобилке)
+  
   const renderFilterContent = () => (
     <>
-      {/* Категории */}
+      {}
       <div className="mb-8">
         <h3 className="font-semibold text-base text-black dark:text-white mb-4 uppercase tracking-wider">Category</h3>
         <ul className="flex flex-col gap-3 text-sm text-neutral-600 dark:text-neutral-400">
@@ -134,7 +134,7 @@ export default function ProductCatalog() {
         </ul>
       </div>
 
-      {/* Бренды */}
+      {}
       <div className="mb-8 border-t border-neutral-100 dark:border-neutral-900 pt-6">
         <h3 className="font-semibold text-base text-black dark:text-white mb-4 uppercase tracking-wider">Brands</h3>
         <div className="flex flex-col gap-3 max-h-[180px] overflow-y-auto pr-2 custom-scrollbar">
@@ -159,7 +159,7 @@ export default function ProductCatalog() {
         </div>
       </div>
 
-      {/* Диапазон цен */}
+      {}
       <div className="mb-8 border-t border-neutral-100 dark:border-neutral-900 pt-6">
         <h3 className="font-semibold text-base text-black dark:text-white mb-4 uppercase tracking-wider">Price range</h3>
         <div className="w-full relative h-1 bg-neutral-200 dark:bg-neutral-800 rounded-full mb-6 mt-5">
@@ -196,7 +196,7 @@ export default function ProductCatalog() {
         </div>
       </div>
 
-      {/* Condition */}
+      {}
       <div className="mb-8 border-t border-neutral-100 dark:border-neutral-900 pt-6">
         <h3 className="font-semibold text-base text-black dark:text-white mb-4 uppercase tracking-wider">Condition</h3>
         <div className="flex flex-col gap-3 text-sm text-neutral-600 dark:text-neutral-400">
@@ -209,7 +209,7 @@ export default function ProductCatalog() {
         </div>
       </div>
 
-      {/* Ratings */}
+      {}
       <div className="border-t border-neutral-100 dark:border-neutral-900 pt-6">
         <h3 className="font-semibold text-base text-black dark:text-white mb-4 uppercase tracking-wider">Ratings</h3>
         <div className="flex flex-col gap-2.5">
@@ -240,14 +240,14 @@ export default function ProductCatalog() {
     <div className="w-full bg-white dark:bg-zinc-950 py-4 md:py-10 transition-colors duration-200 font-sans min-h-screen">
       <div className="max-w-[1320px] mx-auto px-4 md:px-[60px]">
         
-        {/* Хлебные крошки (только десктоп) */}
+        {}
         <div className="hidden md:flex items-center gap-2 text-sm text-neutral-400 dark:text-neutral-500 mb-10">
           <span className="cursor-pointer hover:text-black dark:hover:text-white transition-colors">Home</span>
           <span>/</span>
           <span className="text-black dark:text-white font-medium">Explore Our Products</span>
         </div>
 
-        {/* --- МОБИЛЬНАЯ ПАНЕЛЬ ФИЛЬТРОВ И КОЛИЧЕСТВА ТОВАРОВ (СТРОГО КАК НА ФОТО) --- */}
+        {}
         <div className="flex md:hidden items-center justify-between border-b border-neutral-100 dark:border-neutral-900 pb-4 mb-6">
           <button 
             onClick={() => setIsMobileFilterOpen(true)}
@@ -264,12 +264,12 @@ export default function ProductCatalog() {
 
         <div className="w-full flex gap-[30px]">
           
-          {/* Десктопный Сайдбар */}
+          {}
           <aside className="hidden md:flex flex-col w-[240px] shrink-0 border-r border-neutral-100 dark:border-neutral-900 pr-4">
             {renderFilterContent()}
           </aside>
 
-          {/* Правая часть каталога (Сетка товаров) */}
+          {}
           <main className="flex-1">
             <div className="hidden md:flex justify-end mb-6">
               <div className="border border-neutral-200 dark:border-neutral-800 rounded-[4px] px-4 py-2 flex items-center gap-6 cursor-pointer text-sm font-medium text-black dark:text-white bg-white dark:bg-zinc-900">
@@ -283,7 +283,7 @@ export default function ProductCatalog() {
                 No products found matching the selected filters.
               </div>
             ) : (
-              /* НА МОБИЛКАХ СЕТКА СТАНОВИТСЯ ОПРЯТНОЙ В 2 КОЛОНКИ (как во Frame 937) */
+              
               <div className="grid grid-cols-2 lg:grid-cols-3 gap-x-4 md:gap-x-[30px] gap-y-8 md:gap-y-10">
                 {filteredProducts.map((product) => (
                   <div key={product.id || product._id} className="w-full">
@@ -303,7 +303,7 @@ export default function ProductCatalog() {
         </div>
       </div>
 
-      {/* --- МОБИЛЬНАЯ ВЫЕЗЖАЮЩАЯ ШТОРКА (BOTTOM DRAWER) --- */}
+      {}
       <div 
         className={`fixed inset-0 bg-black/50 z-50 transition-opacity duration-300 md:hidden ${
           isMobileFilterOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
@@ -316,7 +316,7 @@ export default function ProductCatalog() {
           }`}
           onClick={(e) => e.stopPropagation()}
         >
-          {/* Хедер шторки */}
+          {}
           <div className="flex items-center justify-between border-b border-neutral-100 dark:border-neutral-900 pb-4 mb-6 sticky top-0 bg-white dark:bg-zinc-950 z-10">
             <h2 className="text-lg font-bold text-black dark:text-white flex items-center gap-2">
               <SlidersHorizontal size={18} />
@@ -330,12 +330,12 @@ export default function ProductCatalog() {
             </button>
           </div>
 
-          {/* Содержимое фильтров */}
+          {}
           <div className="flex-1 overflow-y-auto pb-24 custom-scrollbar">
             {renderFilterContent()}
           </div>
 
-          {/* Фиксированная кнопка применения */}
+          {}
           <div className="absolute bottom-0 left-0 right-0 p-4 bg-white dark:bg-zinc-950 border-t border-neutral-100 dark:border-neutral-900 flex gap-3">
             <button 
               onClick={() => {

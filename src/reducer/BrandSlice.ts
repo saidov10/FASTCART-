@@ -20,16 +20,16 @@ const initialState: BrandState = {
   error: null,
 }
 
-// 🔥 Асинхронный thunk для загрузки брендов с твоего API
+
 export const getBrands = createAsyncThunk<Brand[], void, { rejectValue: string }>(
   'brands/getBrands',
   async (_, { rejectWithValue }) => {
     try {
-      // Подставь свой базовый URL, если axios не настроен глобально
+      
       const res = await axiosRequest.get('api/Brand/get-brands')
       
-      // Если бэкенд возвращает вложенную структуру типа res.data.data.brands,
-      // то верни нужный путь. Если чистый массив — оставляем res.data
+      
+      
       return res.data.data?.brands || res.data?.brands || res.data
     } catch (error: any) {
       return rejectWithValue(error.response?.data?.message || 'Failed to fetch brands')

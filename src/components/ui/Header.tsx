@@ -12,19 +12,19 @@ export default function Header() {
   const navigate = useNavigate();
   const { t } = useTranslation();
   
-  // Состояние для количества товаров в корзине
+  
   const [cartCount, setCartCount] = useState<number>(0);
 
-  // Функция подсчета элементов в localStorage
+  
   const updateCartCount = () => {
     const savedCart = localStorage.getItem('cartItems');
     if (savedCart) {
       const currentCart: any[] = JSON.parse(savedCart);
       
-      // ВАРИАНТ А: Считать количество уникальных позиций
-      // setCartCount(currentCart.length);
       
-      // ВАРИАНТ Б: Считать общую сумму всех штук товаров (quantity)
+      
+      
+      
       const totalItems = currentCart.reduce((sum, item) => sum + (item.quantity || 1), 0);
       setCartCount(totalItems);
     } else {
@@ -32,9 +32,9 @@ export default function Header() {
     }
   };
 
-  // Подписка на изменения корзины при монтировании хедера
+  
   useEffect(() => {
-    updateCartCount(); // первоначальный расчет
+    updateCartCount(); 
     window.addEventListener('cartUpdated', updateCartCount);
     return () => window.removeEventListener('cartUpdated', updateCartCount);
   }, []);
@@ -129,7 +129,7 @@ export default function Header() {
 
               <button onClick={() => navigate('cart')} className="text-black dark:text-white hover:text-gray-600 dark:hover:text-gray-300 p-1 relative transition-colors">
                 <ShoppingCart size={24} strokeWidth={1.8} />
-                {/* Бейдж рендерится только если в корзине что-то есть */}
+                {}
                 {cartCount > 0 && (
                   <span className="absolute -top-1 -right-1 bg-[#db4444] text-white text-[10px] font-medium rounded-full h-4 w-4 flex items-center justify-center animate-in fade-in zoom-in duration-150">
                     {cartCount}

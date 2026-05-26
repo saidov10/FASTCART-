@@ -5,7 +5,7 @@ import { axiosRequest } from '../utils/token'
 export interface CategoryItem {
   id: number;
   categoryName: string;
-  categoryImage?: string; // на случай, если бэк отдает картинку
+  categoryImage?: string; 
 }
 
 interface CategoryState {
@@ -20,14 +20,14 @@ const initialState: CategoryState = {
   error: null,
 }
 
-// 🔥 GET-запрос для категорий
+
 export const getCategories = createAsyncThunk<CategoryItem[], void, { rejectValue: string }>(
   'api/Category/get-categories',
   async (_, { rejectWithValue }) => {
     try {
       const res = await axiosRequest.get("api/Category/get-categories")
-      // Обычно структура ответа res.data.data.categories или res.data.data
-      // Подстраиваем под твой бэкенд (res.data.data.categories или напрямую массив)
+      
+      
       return res.data.data.categories || res.data.data || []
     } catch (error: any) {
       console.error('[CategorySlice] Error:', error)

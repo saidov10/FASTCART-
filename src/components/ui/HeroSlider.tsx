@@ -9,7 +9,7 @@ import iphone from '../../assets/hero_endframe__cvklg0xk3w6e_large 2.png'
 export default function HeroSlider() {
   const { t } = useTranslation()
   
-  // Обновленные стабильные ссылки на PNG (работают везде без блокировок CORS)
+  
   const slides = [
     {
       id: 1,

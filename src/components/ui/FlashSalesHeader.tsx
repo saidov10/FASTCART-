@@ -90,7 +90,7 @@ export default function FlashSalesHeader() {
             
             <span className="text-[#E07575] text-xl md:text-2xl font-bold pt-4 animate-pulse">:</span>
 
-            {/* Часы */}
+            {}
             <div className="flex flex-col">
               <span className="text-[10px] md:text-xs font-bold text-black dark:text-neutral-400 mb-1">
                 {t("timer.hours")}
@@ -103,7 +103,7 @@ export default function FlashSalesHeader() {
           
             <span className="text-[#E07575] text-xl md:text-2xl font-bold pt-4 animate-pulse">:</span>
 
-            {/* Минуты */}
+            {}
             <div className="flex flex-col">
               <span className="text-[10px] md:text-xs font-bold text-black dark:text-neutral-400 mb-1">
                 {t("timer.minutes")}

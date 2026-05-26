@@ -32,10 +32,10 @@ export default function Home() {
   const [subCategoriesData, setSubCategoriesData] = useState<Record<string, SubCategoryItem[]>>({})
   const [loadingId, setLoadingId] = useState<string | null>(null)
 
-  // ID открытой категории на мобилке
+  
   const [activeMobileId, setActiveMobileId] = useState<string | null>(null)
 
-  // Получаем категории при первой загрузке
+ 
   async function getCategory() {
     try {
       const res = await axiosRequest.get("api/Category/get-categories")
@@ -45,7 +45,7 @@ export default function Home() {
     }
   }
 
-  // Запрос подкатегорий
+  
   async function handleFetchSubCategories(id: string) {
     if (subCategoriesData[id]) return;
 
@@ -63,7 +63,7 @@ export default function Home() {
     }
   }
 
-  // Переключение категории на мобилке
+  
   const handleMobileClick = (id: string) => {
     if (activeMobileId === id) {
       setActiveMobileId(null)
@@ -87,7 +87,7 @@ export default function Home() {
             <div className="w-full md:w-[233px] pt-4 md:pt-10 md:border-r border-gray-200 dark:border-neutral-800 flex-shrink-0 box-border z-20">
 
               <div className="flex md:hidden flex-col w-full pb-4">
-                {/* Горизонтальная лента твоих кнопок */}
+                {}
                 <div className="flex items-center gap-2 overflow-x-auto scrollbar-none snap-x pb-2">
                   {category.map((e) => {
                     const isActive = activeMobileId === e.id;
@@ -104,7 +104,7 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* 💻 ДЕСКТОПНЫЕ КАТЕГОРИИ (Список с ховером справа) */}
+             
               <nav className="hidden md:flex flex-col gap-4 pr-4 relative">
                 {category.map((e) => (
                   <div
@@ -120,7 +120,7 @@ export default function Home() {
                       <ChevronRight size={16} className="opacity-75 group-hover:translate-x-1 transition-transform" />
                     </Link>
 
-                    {/* Всплывающее меню подкатегорий для ПК */}
+                   
                     <div className="absolute left-[217px] top-[-10px] w-[250px] bg-white dark:bg-zinc-900 border border-gray-200 dark:border-neutral-800 shadow-xl rounded-md py-4 px-5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 min-h-[150px]">
 
                       {loadingId === e.id && (

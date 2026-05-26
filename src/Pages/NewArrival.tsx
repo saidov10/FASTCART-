@@ -7,13 +7,13 @@ export default function NewArrival() {
     <div className="w-full bg-white dark:bg-zinc-950 pt-16 pb-24 transition-colors duration-200">
       <div className="max-w-[1320px] mx-auto px-4 md:px-[60px]">
         
-        {/* КРАСНЫЙ МАРКЕР И НАДПИСЬ FEATURED */}
+        {}
         <div className="flex items-center gap-4 mb-5">
           <div className="w-5 h-10 bg-[#DB4444] rounded-[4px]"></div>
           <span className="text-[#DB4444] font-semibold text-base">Featured</span>
         </div>
 
-        {/* ЗАГОЛОВОК СЕКЦИИ */}
+        {}
         <div className="mb-14">
           <h2 className="text-2xl md:text-4xl font-semibold tracking-wide text-black dark:text-white font-sans">
             New Arrival
@@ -23,7 +23,7 @@ export default function NewArrival() {
            <div className="flex flex-col md:grid md:grid-cols-4 md:grid-rows-2 gap-4 lg:gap-[30px] min-h-[600px]">
           
                <div className="md:col-span-2 md:row-span-2 bg-black rounded-[4px] relative overflow-hidden group flex items-end p-6 lg:p-8 min-h-[450px] md:min-h-auto">
-            {/* Картинка с легким зумом при ховере */}
+            {}
             <img 
               src={img1} 
               alt="PlayStation 5" 

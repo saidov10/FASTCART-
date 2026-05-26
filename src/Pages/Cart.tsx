@@ -69,7 +69,7 @@ export default function CartPage() {
           </div>
         ) : (
           <>
-            {/* ================= DESKTOP VERSION ================= */}
+            {}
             <div className="hidden md:block w-full mb-6">
               <div className="grid grid-cols-[2.5fr_1fr_1fr_1fr] bg-white dark:bg-zinc-900 shadow-sm border border-neutral-100 dark:border-zinc-800 rounded-[4px] py-6 px-10 font-normal text-base mb-10 text-left">
                 <div>Product</div>
@@ -120,7 +120,7 @@ export default function CartPage() {
               </div>
             </div>
 
-            {/* ================= MOBILE VERSION ================= */}
+            {}
             <div className="block md:hidden flex flex-col gap-4 mb-6">
               {cartItems.map((item) => {
                 const currentPrice = item.discountPrice || item.price;

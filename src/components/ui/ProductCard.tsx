@@ -48,7 +48,7 @@ export default function ProductCard({ product }: ProductCardProps) {
     ? product.image
     : `${BASE_URL}/images/${product.image}`;
 
-  // Клик по самой карточке переводит на страницу деталей
+  
   const handleCardClick = () => {
     navigate(`/product/${targetId}`)
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -56,7 +56,7 @@ export default function ProductCard({ product }: ProductCardProps) {
 
   const toggleWishlistItem = (e: React.MouseEvent) => {
     e.preventDefault()
-    e.stopPropagation() // Остановка всплытия, чтобы не активировать переход на Detail
+    e.stopPropagation() 
     const savedWishlist = localStorage.getItem('greenshop_wishlist')
     let currentWishlist: any[] = savedWishlist ? JSON.parse(savedWishlist) : []
     const itemIndex = currentWishlist.findIndex(item => (item.id === targetId || item._id === targetId))
@@ -74,7 +74,7 @@ export default function ProductCard({ product }: ProductCardProps) {
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.preventDefault()
-    e.stopPropagation() // Остановка всплытия, чтобы не активировать переход на Detail
+    e.stopPropagation() 
     const savedCart = localStorage.getItem('cartItems')
     let currentCart: any[] = savedCart ? JSON.parse(savedCart) : []
     const existingItem = currentCart.find(item => item.id === targetId)

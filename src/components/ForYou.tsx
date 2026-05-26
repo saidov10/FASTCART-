@@ -4,28 +4,28 @@ import ProductCard from '../components/ui/ProductCard'
 import { getProducts } from '../reducer/ProductSlice'
 import type { AppDispatch, RootState } from '../store/store'
 
-// Импортируем Swiper для карусели на смартфонах
+
 import 'swiper/css'
 import { Swiper, SwiperSlide } from 'swiper/react'
 
 export default function ForYou() {
   const dispatch = useDispatch<AppDispatch>()
   
-  // Забираем данные из твоего Redux-слайса продуктов
+  
   const { products, loading } = useSelector((state: RootState) => state.products)
 
-  // Если товаров в стейте еще нет, делаем запрос к бэкенду
+  
   useEffect(() => {
     if (!products || !Array.isArray(products) || products.length === 0) {
       dispatch(getProducts())
     }
   }, [dispatch, products])
 
-  // Безопасно фильтруем и берем строго первые 4 товара для секции "Just For You"
+  
   const safeProducts = Array.isArray(products) ? products : []
   const justForYouProducts = safeProducts.slice(0, 4)
 
-  // Красивые скелетоны под Dark Mode на время загрузки
+  
   if (loading && justForYouProducts.length === 0) {
     return (
       <div className="w-full bg-white dark:bg-zinc-950 py-10 animate-pulse">
@@ -48,7 +48,7 @@ export default function ForYou() {
     <section className="w-full bg-white dark:bg-zinc-950 py-6 md:py-10 transition-colors duration-200 font-sans">
       <div className="max-w-[1320px] mx-auto px-4 md:px-[60px]">
         
-        {/* Заголовок секции по макету (Just For You) */}
+        {}
         <div className="flex items-center justify-between mb-8">
           <div className="flex items-center gap-4">
             <div className="w-5 h-10 bg-[#DB4444] rounded-[4px]"></div>
@@ -61,7 +61,7 @@ export default function ForYou() {
           </button>
         </div>
 
-        {/* СЛАЙДЕР ДЛЯ МОБИЛОК (< md) — Использует твой ProductCard */}
+        {}
         <div className="block md:hidden">
           <Swiper
             spaceBetween={16}
@@ -80,7 +80,7 @@ export default function ForYou() {
           </Swiper>
         </div>
 
-        {/* ГРИД ДЛЯ ДЕСКТОПА (>= md) — СТРОГО 4 ТОВАРА В РЯД */}
+        {}
         <div className="hidden md:grid grid-cols-4 gap-x-[30px] gap-y-10">
           {justForYouProducts.map((product) => (
             <div key={product.id } className="w-full">

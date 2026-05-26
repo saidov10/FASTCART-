@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useFormik } from "formik";
 import { useNavigate } from 'react-router-dom';
-import { toast } from "sonner"; // Импортируем напрямую из sonner
+import { toast } from "sonner"; 
 import * as Yup from "yup";
 import { axiosRequest } from '../utils/token';
 
@@ -34,7 +34,7 @@ export default function SignUp() {
           phoneNumber: values.phoneNumber,
         });
 
-        // Успешный тост через sonner
+        
         toast.success("Success!", {
           description: "Your account has been created successfully.",
         });

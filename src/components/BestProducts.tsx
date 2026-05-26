@@ -7,7 +7,7 @@ import { getProducts } from '../reducer/ProductSlice'
 import type { AppDispatch, RootState } from '../store/store'
 import ProductCard from './ui/ProductCard'
 
-// Стили Swiper
+
 import { useNavigate } from 'react-router-dom'
 import 'swiper/css'
 import 'swiper/css/bundle'
@@ -75,7 +75,7 @@ export default function BestProducts() {
           </div>
         </div>
 
-        {/* СЛАЙДЕР С ТОВАРАМИ ПО КРИТЕРИЮ RATING === 5 */}
+        {}
         <div className="w-full min-w-0 block">
           <Swiper
             modules={[Navigation]}

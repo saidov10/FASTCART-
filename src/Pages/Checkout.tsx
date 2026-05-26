@@ -15,7 +15,7 @@ export default function CheckoutPage() {
   const [paymentMethod, setPaymentMethod] = useState<'bank' | 'cod'>('cod');
   const [saveInfo, setSaveInfo] = useState(true);
 
-  // Состояния для полей формы
+  
   const [formData, setFormData] = useState({
     firstName: '',
     lastName: '',
@@ -26,7 +26,7 @@ export default function CheckoutPage() {
     emailAddress: '',
   });
 
-  // Загрузка актуальной корзины
+  
   const loadCart = () => {
     const savedCart = localStorage.getItem('cartItems');
     setCartItems(savedCart ? JSON.parse(savedCart) : []);
@@ -38,7 +38,7 @@ export default function CheckoutPage() {
     return () => window.removeEventListener('cartUpdated', loadCart);
   }, []);
 
-  // Расчет стоимости
+  
   const subtotal = cartItems.reduce((acc, item) => {
     const activePrice = item.discountPrice && item.discountPrice < item.price ? item.discountPrice : item.price;
     return acc + activePrice * item.quantity;
@@ -54,7 +54,7 @@ export default function CheckoutPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Логика отправки заказа на бэкенд
+    
     console.log('Order Data:', {
       billingDetails: formData,
       items: cartItems,
@@ -69,7 +69,7 @@ export default function CheckoutPage() {
     <div className="w-full bg-white dark:bg-zinc-950 text-black dark:text-white py-10 transition-colors duration-200 font-sans">
       <div className="max-w-[1320px] mx-auto px-4 md:px-[60px]">
         
-        {/* Хлебные крошки */}
+        {}
         <nav className="text-sm text-black/50 dark:text-white/50 mb-16 max-md:mb-8 text-left">
           <span>Product</span> / <span>View Cart</span> / <span className="text-black dark:text-white">CheckOut</span>
         </nav>
@@ -80,7 +80,7 @@ export default function CheckoutPage() {
 
         <form onSubmit={handleSubmit} className="flex flex-col lg:flex-row justify-between items-start gap-12 xl:gap-[100px]">
           
-          {/* ================= ЛЕВАЯ ЧАСТЬ: ФОРМА БИЛЛИНГА ================= */}
+          {}
           <div className="w-full lg:max-w-[610px] flex flex-col gap-8 text-left">
             
             <div className="flex flex-col gap-2">
@@ -165,7 +165,7 @@ export default function CheckoutPage() {
               />
             </div>
 
-            {/* Чекбокс сохранения информации */}
+            {}
             <label className="flex items-center gap-4 mt-2 cursor-pointer select-none">
               <input
                 type="checkbox"
@@ -179,10 +179,10 @@ export default function CheckoutPage() {
             </label>
           </div>
 
-          {/* ================= ПРАВАЯ ЧАСТЬ: ИТОГИ ЗАКАЗА ================= */}
+          {}
           <div className="w-full lg:max-w-[527px] flex flex-col gap-8 mt-10 lg:mt-0">
             
-            {/* Список товаров в чекауте */}
+            {}
             <div className="flex flex-col gap-8">
               {cartItems.map((item) => {
                 const currentPrice = item.discountPrice || item.price;
@@ -206,7 +206,7 @@ export default function CheckoutPage() {
               )}
             </div>
 
-            {/* Расчет финальной стоимости */}
+            {}
             <div className="flex flex-col gap-4 border-b border-black/40 dark:border-white/20 pb-4 text-left">
               <div className="flex justify-between text-base font-normal">
                 <span>Subtotal:</span>
@@ -224,9 +224,9 @@ export default function CheckoutPage() {
               <span className="font-bold">${total}</span>
             </div>
 
-            {/* Выбор метода оплаты */}
+            {}
             <div className="flex flex-col gap-4 text-left mt-2">
-              {/* Банковская карта */}
+              {}
               <div className="flex items-center justify-between">
                 <label className="flex items-center gap-4 cursor-pointer">
                   <input
@@ -238,14 +238,14 @@ export default function CheckoutPage() {
                   />
                   <span className="text-base font-normal">Bank</span>
                 </label>
-                {/* Логотипы платежных систем */}
+                {}
                 <div className="flex items-center gap-2 opacity-80 dark:invert-0 dark:brightness-100">
                   <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" className="h-3 object-contain" />
                   <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Mastercard_2019_logo.svg" alt="Mastercard" className="h-5 object-contain" />
                 </div>
               </div>
 
-              {/* Наложенный платеж (Наличные) */}
+              {}
               <label className="flex items-center gap-4 cursor-pointer">
                 <input
                   type="radio"
@@ -258,7 +258,7 @@ export default function CheckoutPage() {
               </label>
             </div>
 
-            {/* Купонная система */}
+            {}
             <div className="flex flex-col sm:flex-row gap-4 w-full mt-2">
               <input
                 type="text"
@@ -275,7 +275,7 @@ export default function CheckoutPage() {
               </button>
             </div>
 
-            {/* Кнопка отправки заказа */}
+            {}
             <button
               type="submit"
               disabled={cartItems.length === 0}

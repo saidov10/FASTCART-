@@ -15,7 +15,7 @@ import { Swiper, SwiperSlide } from 'swiper/react'
 import { getCategories } from '../../reducer/CategorySlice'
 import type { AppDispatch, RootState } from '../../store/store'
 
-// Стили Swiper
+
 import 'swiper/css'
 import 'swiper/css/bundle'
 import 'swiper/css/navigation'
@@ -57,13 +57,13 @@ export default function Category() {
     <div className="w-full bg-white dark:bg-zinc-950 pt-10 pb-16 transition-colors duration-200 overflow-hidden border-b border-gray-100 dark:border-neutral-900">
       <div className="max-w-[1320px] mx-auto px-4 md:px-[60px] relative">
         
-        {/* КРАСНЫЙ МАРКЕР */}
+        {}
         <div className="flex items-center gap-4 mb-5">
           <div className="w-5 h-10 bg-[#DB4444] rounded-[4px]"></div>
           <span className="text-[#DB4444] font-semibold text-base">{t('home.categories')}</span>
         </div>
 
-        {/* ЗАГОЛОВОК И КНОПКИ */}
+        {}
         <div className="flex items-center justify-between mb-14">
           <h2 className="text-2xl md:text-4xl font-semibold tracking-wide text-black dark:text-white font-sans">
             {t('home.browseByCategory')}
@@ -79,7 +79,7 @@ export default function Category() {
           </div>
         </div>
 
-        {/* КОНТЕЙНЕР ДЛЯ SWIPER */}
+        {}
         <div className="w-full min-w-0 block">
           <Swiper
             modules={[Navigation]}
@@ -87,7 +87,7 @@ export default function Category() {
             slidesPerView={2} 
             observer={true}
             observeParents={true}
-            grabCursor={true} // Улучшает UX: меняет курсор на руку, показывая, что можно свайпать
+            grabCursor={true} 
             navigation={{
               prevEl: '.cat-prev-btn',
               nextEl: '.cat-next-btn',
@@ -98,7 +98,7 @@ export default function Category() {
               1024: { slidesPerView: 5, spaceBetween: 30 },
               1200: { slidesPerView: 5, spaceBetween: 30 }
             }}
-            className="w-full" // Убрали !overflow-visible, который ломал тач-ивенты
+            className="w-full" 
           >
             {categories.map((category) => {
               return (
