@@ -24,7 +24,6 @@ export default function Detail() {
 
   
   const [isInWishlist, setIsInWishlist] = useState<boolean>(false)
-  const [isInCart, setIsInCart] = useState<boolean>(false)
 
   const BASE_URL = import.meta.env.VITE_API_URL || ''
 
@@ -58,10 +57,6 @@ export default function Detail() {
     const savedWishlist = localStorage.getItem('greenshop_wishlist')
     const currentWishlist: any[] = savedWishlist ? JSON.parse(savedWishlist) : []
     setIsInWishlist(currentWishlist.some(item => item.id === numericId))
-
-    const savedCart = localStorage.getItem('cartItems')
-    const currentCart: any[] = savedCart ? JSON.parse(savedCart) : []
-    setIsInCart(currentCart.some(item => item.id === numericId))
   }
 
   useEffect(() => {
@@ -108,7 +103,7 @@ export default function Detail() {
 
   
   const galleryImages = product.images && product.images.length > 0 
-    ? product.images.map(img => getFullImageUrl(img))
+    ? product.images.map((img: string) => getFullImageUrl(img))
     : [mainImageUrl]
 
   
@@ -162,7 +157,6 @@ export default function Detail() {
 
     localStorage.setItem('cartItems', JSON.stringify(currentCart))
     window.dispatchEvent(new Event('cartUpdated'))
-    setIsInCart(true)
     navigate('/cart')
   }
 
@@ -182,7 +176,7 @@ export default function Detail() {
           {}
           <div className="w-full lg:flex-1 flex flex-col-reverse md:flex-row gap-4">
             <div className="flex flex-row md:flex-col gap-4 w-full md:w-[170px] max-md:justify-start overflow-x-auto pb-2 md:pb-0">
-              {galleryImages.map((img, idx) => (
+              {galleryImages.map((img: string, idx: number) => (
                 <div
                   key={idx}
                   onClick={() => setActiveImage(img)}

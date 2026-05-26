@@ -32,8 +32,6 @@ export default function Home() {
   const [subCategoriesData, setSubCategoriesData] = useState<Record<string, SubCategoryItem[]>>({})
   const [loadingId, setLoadingId] = useState<string | null>(null)
 
-  
-  const [activeMobileId, setActiveMobileId] = useState<string | null>(null)
 
  
   async function getCategory() {
@@ -63,15 +61,6 @@ export default function Home() {
     }
   }
 
-  
-  const handleMobileClick = (id: string) => {
-    if (activeMobileId === id) {
-      setActiveMobileId(null)
-    } else {
-      setActiveMobileId(id)
-      handleFetchSubCategories(id)
-    }
-  }
 
   useEffect(() => {
     getCategory()
@@ -90,7 +79,6 @@ export default function Home() {
                 {}
                 <div className="flex items-center gap-2 overflow-x-auto scrollbar-none snap-x pb-2">
                   {category.map((e) => {
-                    const isActive = activeMobileId === e.id;
                     return (
                       <Link
                         key={e.id}

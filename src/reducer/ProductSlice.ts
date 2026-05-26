@@ -21,6 +21,8 @@ export interface ProductItem {
   subCategoryId: number;
   categoryId: number;
   categoryName: string;
+  condition?: string;
+  _id?: string | number;
 }
 
 interface ProductState {
